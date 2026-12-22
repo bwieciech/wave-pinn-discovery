@@ -1,0 +1,10 @@
+jax>=0.4.35
+optax>=0.2.4
+matplotlib>=3.8
+numpy>=1.26
+ipykernel>=6.29
+nbformat>=5.10
+nbclient>=0.10
+black>=24
+coverage>=7.6
+ipywidgets>=8.1,<9
